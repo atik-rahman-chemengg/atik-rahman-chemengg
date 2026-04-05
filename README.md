@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Atikur Rahman
 
-<!--
-**atik-rahman-chemengg/atik-rahman-chemengg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Chemical Engineering Graduate  
+ Interested in Computational Material Science & AI  
+ Learning Python & Machine Learning  
 
-Here are some ideas to get you started:
+##  Current Focus
+- Python Programming  
+- Data Analysis (NumPy, Pandas)  
+- Machine Learning Basics  
+- Applying AI in Material Design  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Projects
+-  Python Learning Journey (ongoing)
+-  Chemical Data Analysis (coming soon)
+-  ML for Reaction Prediction (future)
+
+##  Research Interest
+- First-principles material design  
+- Data-driven modeling  
+- Catalysis & energy materials  
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/atik00/
